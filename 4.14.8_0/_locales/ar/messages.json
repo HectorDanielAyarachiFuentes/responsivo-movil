@@ -1,0 +1,677 @@
+{
+   "android_smartphone": {
+      "message": "\u003Ci class='mdi'>&#xe922;\u003C/i> هواتف أندرويد"
+   },
+   "apple_smartphone": {
+      "message": "\u003Ci class='mdi'>&#xeabe;\u003C/i> هواتف آبل"
+   },
+   "button_feedback": {
+      "message": "أضف تقييمًا"
+   },
+   "button_message": {
+      "message": "أرسل لنا رسالة"
+   },
+   "close": {
+      "message": "إغلاق"
+   },
+   "contact": {
+      "message": "--------------------------------------------------------"
+   },
+   "contact_message_field_name": {
+      "message": "اسم الجهاز"
+   },
+   "contact_message_field_placeholder": {
+      "message": "Samsung Galaxy S24 Ultra، iPhone 17 Pro Max، إلخ."
+   },
+   "contact_title": {
+      "message": "الجهاز الذي تبحث عنه غير موجود في القائمة؟ أخبرنا!"
+   },
+   "context_menu": {
+      "message": "--------------------------------------------------------"
+   },
+   "context_menu_activate": {
+      "message": "تفعيل العرض المتجاوب على هذه الصفحة"
+   },
+   "copied": {
+      "message": "تم النسخ"
+   },
+   "dimensions": {
+      "message": "الأبعاد"
+   },
+   "error": {
+      "message": "خطأ"
+   },
+   "error_contact": {
+      "message": "{يرجى الاتصال بنا} إذا استمرت المشكلة."
+   },
+   "extDescription": {
+      "message": "محاكي الهواتف الذكية والأجهزة اللوحية على الكمبيوتر مع العديد من النماذج لاختبار موقعك المتجاوب."
+   },
+   "extName": {
+      "message": "محاكي الهاتف المحمول - اختبار الموقع المتجاوب"
+   },
+   "feedback": {
+      "message": "--------------------------------------------------------"
+   },
+   "feedback_close": {
+      "message": "عدم الرد"
+   },
+   "feedback_company_type": {
+      "message": "ما هو نوع شركتك؟"
+   },
+   "feedback_company_type_agency": {
+      "message": "شركة صغيرة (10-49 موظفًا)"
+   },
+   "feedback_company_type_freelance": {
+      "message": "مستقل"
+   },
+   "feedback_company_type_grandeentreprise": {
+      "message": "شركة كبيرة جدًا / مجموعة (5000+ موظف)"
+   },
+   "feedback_company_type_micro_business": {
+      "message": "شركة صغيرة (1-9 موظفين)"
+   },
+   "feedback_company_type_pme": {
+      "message": "شركة كبيرة (250-4999 موظفًا)"
+   },
+   "feedback_company_type_startup": {
+      "message": "شركة متوسطة (50-249 موظفًا)"
+   },
+   "feedback_error_required": {
+      "message": "جميع الحقول فارغة 🤔"
+   },
+   "feedback_frequency": {
+      "message": "كم مرة تستخدم هذه الإضافة؟"
+   },
+   "feedback_frequency_occasionnel": {
+      "message": "أحيانًا"
+   },
+   "feedback_frequency_plusieursfoisparsemaine": {
+      "message": "عدة مرات في الأسبوع"
+   },
+   "feedback_frequency_quotidien": {
+      "message": "يوميًا"
+   },
+   "feedback_frequency_rare": {
+      "message": "نادرًا"
+   },
+   "feedback_improvements": {
+      "message": "ما التحسينات التي تود رؤيتها؟"
+   },
+   "feedback_improvements_placeholder": {
+      "message": "فكرة، احتكاك، نقص..."
+   },
+   "feedback_profession": {
+      "message": "ما هو قسمك المهني؟"
+   },
+   "feedback_profession_designer": {
+      "message": "تصميم"
+   },
+   "feedback_profession_developer": {
+      "message": "تطوير"
+   },
+   "feedback_profession_marketing": {
+      "message": "تسويق"
+   },
+   "feedback_profession_other": {
+      "message": "آخر"
+   },
+   "feedback_profession_product": {
+      "message": "إدارة المنتج"
+   },
+   "feedback_profession_qa": {
+      "message": "اختبار / ضمان الجودة"
+   },
+   "feedback_profession_sales": {
+      "message": "مبيعات"
+   },
+   "feedback_submit": {
+      "message": "إرسال"
+   },
+   "feedback_submitted": {
+      "message": "شكرًا جزيلاً لتعليقاتك 🤗"
+   },
+   "feedback_title": {
+      "message": "ساعدنا في جعل Mobile FIRST أكثر فائدة لك 🚀"
+   },
+   "feedback_useCases_placeholder": {
+      "message": "اختبار موقعي، تقديم عروض للعملاء..."
+   },
+   "feedback_use_cases": {
+      "message": "لماذا تستخدم Mobile FIRST؟"
+   },
+   "get_pro": {
+      "message": "احصل على النسخة PRO"
+   },
+   "global": {
+      "message": "--------------------------------------------------------"
+   },
+   "global_cancel": {
+      "message": "إلغاء"
+   },
+   "link": {
+      "message": "رابط"
+   },
+   "logout_modale_button": {
+      "message": "تسجيل الدخول"
+   },
+   "logout_modale_message": {
+      "message": "لم يعد هذا الجهاز جزءًا من أجهزتك المصرح بها. إذا قمت بإزالة هذا الوصول يدويًا، يلزم تسجيل الدخول مرة أخرى."
+   },
+   "logout_modale_message_2": {
+      "message": "ℹ️ هل ترغب في مشاركة اشتراكك؟ للسماح لأشخاص آخرين، أضفهم ببساطة من قسم \"المستخدمون\" في حسابك."
+   },
+   "logout_modale_title": {
+      "message": "لقد تم تسجيل خروجك تلقائيًا من هذا الجهاز"
+   },
+   "menu": {
+      "message": "--------------------------------------------------------"
+   },
+   "menu_add_window": {
+      "message": "إضافة نموذج محاكاة"
+   },
+   "menu_change_device": {
+      "message": "تغيير النموذج"
+   },
+   "menu_close_alone": {
+      "message": "تعطيل المحاكي"
+   },
+   "menu_close_multi": {
+      "message": "إغلاق هذه النافذة"
+   },
+   "menu_contact_devices": {
+      "message": "\u003Ci class='mdi'>&#xe900;\u003C/i> الجهاز الذي تبحث عنه غير موجود في القائمة؟ أخبرنا!"
+   },
+   "menu_extensions": {
+      "message": "اكتشف إضافات Chrome الأخرى الخاصة بنا"
+   },
+   "menu_faq_all": {
+      "message": "عرض جميع الأسئلة الشائعة"
+   },
+   "menu_faq_ignonito_mode": {
+      "message": "كيف يمكن تفعيل المحاكي في وضع التصفح الخاص؟"
+   },
+   "menu_faq_media_queries": {
+      "message": "الاستعلامات الإعلامية الخاصة بي غير معترف بها"
+   },
+   "menu_faq_scroll": {
+      "message": "لا يمكن التمرير في المحاكي"
+   },
+   "menu_faq_shortcut": {
+      "message": "كيف يمكن إعداد اختصارات لوحة المفاتيح؟"
+   },
+   "menu_faq_subscription": {
+      "message": "لماذا لا يعمل اشتراكي؟"
+   },
+   "menu_faq_title": {
+      "message": "أسئلة شائعة"
+   },
+   "menu_help_center": {
+      "message": "مركز المساعدة"
+   },
+   "menu_info_device": {
+      "message": "مواصفات وصورة الجهاز"
+   },
+   "menu_info_device_features": {
+      "message": "المواصفات (دقة العرض، إلخ.)"
+   },
+   "menu_info_device_mockup": {
+      "message": "صورة مجانية بصيغة PNG شفافة"
+   },
+   "menu_report": {
+      "message": "الإبلاغ عن خطأ"
+   },
+   "menu_rotate": {
+      "message": "تغيير الاتجاه"
+   },
+   "menu_screencast": {
+      "message": "📹 تسجيل فيديو للشاشة"
+   },
+   "menu_screenshot": {
+      "message": "📷 التقاط لقطة شاشة"
+   },
+   "menu_send_improvement": {
+      "message": "اقتراح تحسين"
+   },
+   "menu_send_message": {
+      "message": "مركز المساعدة"
+   },
+   "menu_settings": {
+      "message": "الإعدادات"
+   },
+   "menu_share": {
+      "message": "مشاركة مع زميل، صديق،..."
+   },
+   "menu_vote_feature": {
+      "message": "صوت للميزات التي ترغب فيها"
+   },
+   "menu_zoom": {
+      "message": "تكبير داخل الجهاز"
+   },
+   "modales": {
+      "message": "--------------------------------------------------------"
+   },
+   "more_settings": {
+      "message": "المزيد من الإعدادات"
+   },
+   "new_ios26_h1": {
+      "message": "اكتشف الآن واجهة \"Liquid Glass\" الجديدة لـ Safari iOS 26 لاختبارات أكثر واقعية!"
+   },
+   "new_ios26_h2": {
+      "message": "متاح على جميع إصدارات iPhone&nbsp;15 وiPhone&nbsp;16"
+   },
+   "new_iphone_17_h1": {
+      "message": "جديد!\u003Cbr>اختبر الآن مواقعك مع iPhone&nbsp;17."
+   },
+   "new_iphone_17_h2": {
+      "message": "iPhone&nbsp;17، iPhone&nbsp; Air، iPhone&nbsp;17 PRO & iPhone&nbsp;17 PRO MAX متاحة في المحاكي."
+   },
+   "new_video_feature_h1": {
+      "message": "اكتشف الآن ميزة تسجيل الفيديو الجديدة!"
+   },
+   "new_video_feature_h2": {
+      "message": "سجل بجودة أفضل، مع خيارات جديدة وخلفية شفافة"
+   },
+   "notification_update_title_v100_100_100": {
+      "message": "\u003Cstrong class='mb-2 is-block'>معلومة\u003C/strong>التمرير باللمس غير متاح، ولكن يمكنك \u003Cstrong>عرض شريط التمرير\u003C/strong> إذا لم يكن لديك عجلة ماوس أو لوحة لمس للتمرير.\u003Cbr>\u003Cbr>هذا خيار في الإعدادات في الأسفل إلى اليمين \u003Ci class='mdi'>&#xe905;\u003C/i>"
+   },
+   "notification_update_title_v4_12_0": {
+      "message": "\u003Cstrong class='mb-2 is-block'>تحديث v4.12.0\u003C/strong>ميزة جديدة في النسخة PRO، \u003Cstrong>تحرير لقطات الشاشة\u003C/strong>. أزرار لرسم الأشكال، إضافة نص، إلخ. \u003Ci class='mdi'>&#xe903;\u003C/i>"
+   },
+   "notification_update_title_v4_14_0": {
+      "message": "\u003Cstrong class='mb-2 is-block'>تحديث v4.14.0\u003C/strong>اكتشف الآن ميزة \u003Cstrong>تسجيل الفيديو\u003C/strong> الجديدة! \u003Ci class='mdi'>&#xe90e;\u003C/i>"
+   },
+   "notification_update_title_v4_14_5": {
+      "message": "\u003Cstrong class='mb-2 is-block'>تحديث v4.14.5\u003C/strong>زيادة كبيرة في \u003Cstrong>دقة وجودة\u003C/strong> لقطات الشاشة \u003Ci class='mdi'>&#xe903;\u003C/i>"
+   },
+   "notification_update_title_vwelcome": {
+      "message": "\u003Cstrong class='mb-2 is-block'>مرحبًا بك في Mobile FIRST 👋\u003C/strong>حاكي الهواتف، الأجهزة اللوحية وأجهزة الكمبيوتر بنقرة واحدة لاختبار وعرض مواقعك بسهولة.\u003Cbr>\u003Cbr>\u003Cstrong>القائمة موجودة على اليمين ➡️\u003C/strong>"
+   },
+   "notifications": {
+      "message": "--------------------------------------------------------"
+   },
+   "optional": {
+      "message": "اختياري"
+   },
+   "other_extensions": {
+      "message": "--------------------------------------------------------"
+   },
+   "other_extensions_button": {
+      "message": "تثبيت"
+   },
+   "other_extensions_color_picker_description": {
+      "message": "تتيح لك هذه الإضافة التقاط أي لون على الشاشة."
+   },
+   "other_extensions_color_picker_title": {
+      "message": "منتقي الألوان"
+   },
+   "other_extensions_font_finder_description": {
+      "message": "حدد بنقرة واحدة الخط المستخدم على أي نص في صفحة ويب."
+   },
+   "other_extensions_font_finder_title": {
+      "message": "مكتشف الخطوط"
+   },
+   "other_extensions_h1": {
+      "message": "اكتشف إضافاتنا المجانية الجديدة"
+   },
+   "others": {
+      "message": "\u003Ci class='mdi'>&#xe921;\u003C/i> خاصة"
+   },
+   "popup": {
+      "message": "--------------------------------------------------------"
+   },
+   "popup_activate_local_files_button": {
+      "message": "تفعيل الخيار"
+   },
+   "popup_activate_local_files_info": {
+      "message": "لا يمكن تفعيل هذا المحاكي افتراضيًا على الملفات المحلية (file:///) ولكن يمكنك تفعيل الخيار يدويًا في إعدادات Chrome."
+   },
+   "popup_site_incompatible": {
+      "message": "المحاكي غير قابل للتفعيل على هذه الصفحة الأصلية لمتصفحك. حاول في علامة تبويب أخرى أو تصفح موقعًا ثم أعد المحاولة."
+   },
+   "pro": {
+      "message": "--------------------------------------------------------"
+   },
+   "pro_modale_avantage_1": {
+      "message": "جميع إعدادات الفيديو"
+   },
+   "pro_modale_avantage_2": {
+      "message": "إزالة الإعلانات"
+   },
+   "pro_modale_billed_annualy": {
+      "message": "يتم الفوترة سنويًا"
+   },
+   "pro_modale_button": {
+      "message": "أشترك"
+   },
+   "pro_modale_from": {
+      "message": "ابتداءً من"
+   },
+   "pro_modale_h1": {
+      "message": "كن محترفًا"
+   },
+   "pro_modale_h1_ads": {
+      "message": "إزالة الإعلانات"
+   },
+   "pro_modale_h1_all_formats": {
+      "message": "حوّل لقطات الفيديو الخاصة بك إلى صيغ GIF وMP4"
+   },
+   "pro_modale_h1_devices": {
+      "message": "حاكي جميع الأجهزة"
+   },
+   "pro_modale_h1_image_editor": {
+      "message": "حرر لقطاتك"
+   },
+   "pro_modale_h1_screencast": {
+      "message": "افتح جميع إعدادات تسجيل الفيديو"
+   },
+   "pro_modale_h1_settings": {
+      "message": "افتح جميع الإعدادات"
+   },
+   "pro_modale_h1_unlimited_screenshots": {
+      "message": "التقط لقطات شاشة بلا حدود"
+   },
+   "pro_modale_h2": {
+      "message": "كن محترفًا وساهم بنشاط في تطوير هذه الإضافة بدعم مطورها."
+   },
+   "pro_modale_link_1": {
+      "message": "أو"
+   },
+   "pro_modale_link_2": {
+      "message": "أقوم بتسجيل الدخول"
+   },
+   "pro_modale_link_3": {
+      "message": "إلى حسابي المشترك"
+   },
+   "pro_modale_recurring_month": {
+      "message": "شهر"
+   },
+   "pro_modale_savings": {
+      "message": "وفر"
+   },
+   "review": {
+      "message": "--------------------------------------------------------"
+   },
+   "review_h1": {
+      "message": "كيف تقيم هذه الإضافة؟"
+   },
+   "review_note_feedback": {
+      "message": "شكرًا لتعليقاتك، لا تتردد في إرسال رسالة لنا حتى نتمكن من تحسين هذه الإضافة."
+   },
+   "review_note_store": {
+      "message": "شكرًا لتعليقاتك، لا تتردد في إضافة تقييم على متجر Google. سأكون ممتنًا جدًا 😊"
+   },
+   "screencast": {
+      "message": "--------------------------------------------------------"
+   },
+   "screencast_camera_permission_denied": {
+      "message": "تم رفض إذن الوصول إلى الكاميرا."
+   },
+   "screencast_error": {
+      "message": "حدث خطأ أثناء التسجيل. {انقر هنا} للحصول على حل بديل."
+   },
+   "screencast_error_media_stream_track_processor_or_generator": {
+      "message": "إصدار Chrome الخاص بك قديم جدًا لهذه الميزة. يرجى تحديث Chrome إلى إصدار أعلى من 94.0"
+   },
+   "screencast_microphone_permission_denied": {
+      "message": "تم رفض إذن الوصول إلى الميكروفون."
+   },
+   "screencast_modale_auto_stop_limit_reached": {
+      "message": "تسجيلات الفيديو محدودة بـ 5 دقائق في النسخة المجانية."
+   },
+   "screencast_modale_contact": {
+      "message": "الإبلاغ عن خطأ، اقتراح تحسين"
+   },
+   "screencast_modale_copy": {
+      "message": "نسخ"
+   },
+   "screencast_modale_download_gif": {
+      "message": "متوافق في كل مكان، لكن بجودة أقل (مع شفافية إذا تم تفعيل الخيار)"
+   },
+   "screencast_modale_download_mp4": {
+      "message": "أفضل توافق مع PowerPoint، لكن بدون شفافية"
+   },
+   "screencast_modale_download_webm": {
+      "message": "تنزيل بصيغة WEBM الافتراضية (مع شفافية إذا تم تفعيل الخيار)"
+   },
+   "screencast_modale_gif_duration_limit_info": {
+      "message": "الحد الأقصى لمدة GIF هو 60 ثانية. بعد ذلك سيكون الملف كبيرًا جدًا."
+   },
+   "screencast_modale_texte": {
+      "message": "يمكنك تنزيل هذا الفيديو بصيغ مختلفة أو الحصول على رابط للمشاركة."
+   },
+   "screencast_modale_title": {
+      "message": "تسجيل فيديو"
+   },
+   "screencast_modale_upload": {
+      "message": "الحصول على رابط للمشاركة"
+   },
+   "screencast_quality_info_tooltip": {
+      "message": "تؤثر جودة الفيديو على معدل البت، fps ودقة التسجيل. كلما كانت الجودة أعلى، كان الملف أكبر."
+   },
+   "screencast_start_recording": {
+      "message": "بدء التسجيل"
+   },
+   "screencast_tooltip_device": {
+      "message": "تسجيل فيديو للجهاز فقط"
+   },
+   "screencast_tooltip_tab": {
+      "message": "تسجيل فيديو للعلامة مع الجهاز"
+   },
+   "screenshot": {
+      "message": "--------------------------------------------------------"
+   },
+   "screenshot_button": {
+      "message": "إنشاء لقطة"
+   },
+   "screenshot_editor_arrow": {
+      "message": "رسم سهم"
+   },
+   "screenshot_editor_close": {
+      "message": "إغلاق المحرر"
+   },
+   "screenshot_editor_color": {
+      "message": "لون الخط"
+   },
+   "screenshot_editor_ellipse": {
+      "message": "رسم دائرة"
+   },
+   "screenshot_editor_line": {
+      "message": "رسم خط"
+   },
+   "screenshot_editor_pen": {
+      "message": "رسم حر"
+   },
+   "screenshot_editor_rect": {
+      "message": "رسم مستطيل"
+   },
+   "screenshot_editor_stroke_width": {
+      "message": "سمك الخط"
+   },
+   "screenshot_editor_undo": {
+      "message": "إلغاء آخر إجراء"
+   },
+   "screenshot_menu_1": {
+      "message": "التقاط مع الجهاز"
+   },
+   "screenshot_menu_2": {
+      "message": "التقاط الموقع فقط"
+   },
+   "screenshot_menu_3": {
+      "message": "التقاط الصفحة بالكامل"
+   },
+   "screenshot_menu_4": {
+      "message": "التقاط كل العلامة"
+   },
+   "screenshot_menu_stop_fullpage": {
+      "message": "إيقاف قبل نهاية الصفحة"
+   },
+   "screenshot_modale_copy": {
+      "message": "نسخ الصورة إلى الحافظة"
+   },
+   "screenshot_modale_download_png": {
+      "message": "تنزيل بصيغة PNG (بدون ضغط)"
+   },
+   "screenshot_modale_download_webp": {
+      "message": "تنزيل بصيغة WEBP، متوافق تقريبًا في كل مكان وضغط محسن (موصى به)"
+   },
+   "screenshot_modale_edit": {
+      "message": "تحرير اللقطة"
+   },
+   "screenshot_modale_help": {
+      "message": "لحفظ الصورة بحجم كبير، يكفي النقر بزر الماوس الأيمن عليها ثم \"نسخ الصورة\" أو \"حفظ\"."
+   },
+   "screenshot_modale_title": {
+      "message": "لقطة"
+   },
+   "screenshot_workaround": {
+      "message": "--------------------------------------------------------"
+   },
+   "screenshot_workaround_context": {
+      "message": "السياق"
+   },
+   "screenshot_workaround_context_text": {
+      "message": "بسبب بعض القيود التقنية، قد تتلقى رسالة خطأ عند التقاط الشاشة."
+   },
+   "screenshot_workaround_solution": {
+      "message": "حل بديل"
+   },
+   "screenshot_workaround_solution_text": {
+      "message": "في هذه الحالة، لبدء الالتقاط، يكفي النقر بزر الماوس الأيمن في أي مكان على الصفحة، واختيار الإدخال «محاكي الجوال»، ثم «📷 التقاط لقطة شاشة»"
+   },
+   "screenshot_workaround_title": {
+      "message": "حل بديل لالتقاط الشاشة"
+   },
+   "select": {
+      "message": "اختر..."
+   },
+   "settings": {
+      "message": "--------------------------------------------------------"
+   },
+   "settings_batterie_level": {
+      "message": "مستوى البطارية في رأس الجهاز (%)"
+   },
+   "settings_camera": {
+      "message": "كاميرا"
+   },
+   "settings_change_analytics": {
+      "message": "أساعد مطور هذه الإضافة على تحسين منتجه بفضل Posthog. جميع البيانات مجهولة الهوية."
+   },
+   "settings_change_background": {
+      "message": "تغيير لون الخلفية"
+   },
+   "settings_change_cursor": {
+      "message": "عدم تغيير نمط المؤشر في webview"
+   },
+   "settings_countdown": {
+      "message": "العد التنازلي (ثواني)"
+   },
+   "settings_default_device": {
+      "message": "الجهاز الافتراضي عند كل تفعيل"
+   },
+   "settings_default_device_placeholder": {
+      "message": "اختر جهازًا"
+   },
+   "settings_device_default_url": {
+      "message": "تغيير URL المعروض في الجهاز"
+   },
+   "settings_device_hide": {
+      "message": "عدم عرض الجهاز"
+   },
+   "settings_fullscreen": {
+      "message": "الموقع في وضع ملء الشاشة في الجهاز"
+   },
+   "settings_h2_device": {
+      "message": "الجهاز"
+   },
+   "settings_h2_global": {
+      "message": "عام"
+   },
+   "settings_hide_header_footer": {
+      "message": "إخفاء العناصر العلوية والسفلية للمتصفح في webview (PWA)"
+   },
+   "settings_hide_keyboard": {
+      "message": "عدم عرض لوحة المفاتيح الوهمية عند التركيز على حقل إدخال"
+   },
+   "settings_microphone": {
+      "message": "ميكروفون"
+   },
+   "settings_presenter_mode": {
+      "message": "وضع العرض (القائمة اليمنى مرئية فقط عند التمرير)"
+   },
+   "settings_pro_account": {
+      "message": "إدارة اشتراكي"
+   },
+   "settings_scrollbar_show": {
+      "message": "عرض شريط التمرير الأصلي في الجهاز"
+   },
+   "settings_shortcuts": {
+      "message": "تحديد اختصارات لوحة المفاتيح"
+   },
+   "settings_theme": {
+      "message": "الثيم"
+   },
+   "settings_theme_auto": {
+      "message": "تلقائي"
+   },
+   "settings_theme_dark": {
+      "message": "داكن"
+   },
+   "settings_theme_light": {
+      "message": "فاتح"
+   },
+   "settings_transparent_background": {
+      "message": "خلفية شفافة"
+   },
+   "settings_transparent_background_info": {
+      "message": "يتطلب هذا الخيار حسابات أكثر وبالتالي احتمال تباطؤ العرض بناءً على جهاز الكمبيوتر الخاص بك (متوافق فقط مع صيغ WEBM وGIF)"
+   },
+   "settings_video_quality": {
+      "message": "جودة الفيديو"
+   },
+   "settings_video_quality_high": {
+      "message": "ممتازة"
+   },
+   "settings_video_quality_low": {
+      "message": "متوسطة"
+   },
+   "settings_video_quality_medium": {
+      "message": "جيدة"
+   },
+   "sharing": {
+      "message": "--------------------------------------------------------"
+   },
+   "sharing_h1": {
+      "message": "هل هذا المحاكي المحمول مفيد لك؟"
+   },
+   "sharing_h2": {
+      "message": "إذاً شاركه مع زملائك أو أصدقائك"
+   },
+   "sharing_review_1": {
+      "message": "وإذا كان لديك دقيقة ل"
+   },
+   "sharing_review_2": {
+      "message": "إضافة مراجعة"
+   },
+   "sharing_review_3": {
+      "message": "فهذا هو الكرز على الكعكة! 🙂"
+   },
+   "sharing_review_button": {
+      "message": "أضيف مراجعة"
+   },
+   "sharing_txt": {
+      "message": "محاكي لاختبار موقعك على الجوال والجهاز اللوحي"
+   },
+   "simulator": {
+      "message": "--------------------------------------------------------"
+   },
+   "simulator_footer_info": {
+      "message": "هذه مجرد صورة. استخدم لوحة المفاتيح الخاصة بك."
+   },
+   "simulator_header_info": {
+      "message": "هذه مجرد صورة. لتغيير URL استخدم الحقل في Chrome أعلاه."
+   },
+   "tablet": {
+      "message": "\u003Ci class='mdi'>&#xe920;\u003C/i> أجهزة لوحية"
+   }
+}
